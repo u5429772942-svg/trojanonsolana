@@ -1,0 +1,1230 @@
+<!DOCTYPE html><html lang="en"><head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:site" content="@site">
+      <meta name="twitter:creator" content="@trojantrading">
+      <meta property="og:url" content="https://trojan.com">
+      <meta property="og:type" content="website">
+      <meta property="og:image" content="https://trojan.com/og.jpg">
+      <meta property="og:image:alt" content="Trojan">
+      <meta property="og:image:type" content="image/jpeg">
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+      <meta property="og:locale" content="en">
+      <meta property="og:site_name" content="Trojan">
+      <link rel="canonical" href="https://trojan.com/">
+      <title>Fund Your Trojan Wallet - Deposit SOL</title>
+      <meta name="robots" content="index,follow">
+      <meta name="description" content="Fund your Trojan wallet with SOL to start trading. Minimum 2 SOL required. Get 40% bonus on deposits of 10+ SOL for new members.">
+      <meta property="og:title" content="Fund Your Trojan Wallet - Deposit SOL">
+      <meta property="og:description" content="Fund your Trojan wallet with SOL to start trading. Minimum 2 SOL required. Get 40% bonus on deposits of 10+ SOL for new members.">
+      <meta name="next-head-count" content="23">
+      <link rel="apple-touch-icon" sizes="180x180" href="https://trojan.com/apple-touch-icon.png">
+      <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+      <link rel="manifest" href="https://trojan.com/site.webmanifest">
+      <link rel="mask-icon" href="https://trojan.com/safari-pinned-tab.svg" color="#000000">
+      <meta name="theme-color" content="#000000">
+      <link rel="stylesheet" href="c926c360a40f07c7.css" data-n-g="">
+      <script src="tron.js" defer></script>
+      <style id="__jsx-3374763626">:root{--font-geist-sans:__variable_3a0388;--font-cinzel-serif:__variable_384f21;--font-sf-mono:__variable_0a55c2}</style>
+      <script data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement {}); } })(["next-route-announcer"])</script>
+     
+   <style id="w3mStyles">@import url("css2.css");
+        @keyframes dash {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.mobile-redirect-content {
+    padding-top: 12px;
+    padding-bottom: 24px;
+    padding-right: 24px;
+    padding-left: 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wallet-loading-container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 32px;
+}
+
+.loading-ring {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.loading-stroke {
+    fill: none;
+    stroke: var(--w3m-accent-color, #5673ff);
+    stroke-width: 4;
+    stroke-linecap: round;
+    animation: dash 1s linear infinite;
+}
+
+.wallet-icon-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 64px;
+    height: 64px;
+    border-radius: var(--w3m-radius-l, 16px);
+    background: var(--w3m-color-bg-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wallet-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--w3m-radius-m, 12px);
+}
+
+.redirect-title {
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--w3m-color-fg-100);
+    line-height: 1.3;
+}
+
+.redirect-description {
+    margin: 0;
+    font-size: 14px;
+    color: var(--w3m-color-fg-200);
+    line-height: 1.5;
+    max-width: 280px;
+    text-align: center;
+}
+:root {
+    /* Light theme variables */
+    --w3m-bg-overlay: rgba(0, 0, 0, 0.15);
+    --w3m-bg-primary: #ffffff;
+    --w3m-bg-secondary: rgba(0, 0, 0, 0.02);
+    --w3m-bg-hover: rgba(0, 0, 0, 0.05);
+    --w3m-bg-active: rgba(0, 0, 0, 0.1);
+    --w3m-bg-button: color(srgb 0.4 0.49 1);
+    --w3m-bg-button-hover: color(srgb 0.4 0.49 1 / 0.9);
+    --w3m-bg-button-active: color(srgb 0.4 0.49 1 / 0.8);
+    --w3m-text-primary: #0a0a0a;
+    --w3m-text-secondary: #798686;
+    --w3m-text-button: #ffffff;
+    --w3m-border-primary: rgba(0, 0, 0, 0.1);
+    --w3m-shadow-primary: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgba(224, 225, 233, 0.25) 0px 4px 12px 4px;
+    --w3m-tag-success-bg: #daf0e4;
+    --w3m-tag-success-text: #26b562;
+    
+    /* Radius variables */
+    --w3m-radius-xs: 8px;
+    --w3m-radius-s: 16px;
+    --w3m-radius-m: 24px;
+    --w3m-radius-l: 36px;
+    --w3m-radius-xl: 48px;
+    
+    /* Current radius (default L) */
+    --w3m-radius-modal: var(--w3m-radius-l);
+    --w3m-radius-card: calc(var(--w3m-radius-modal) * 0.44);
+    --w3m-radius-button: calc(var(--w3m-radius-modal) * 0.33);
+    --w3m-radius-wallet: calc(var(--w3m-radius-modal) * 0.44);
+    --w3m-radius-icon: calc(var(--w3m-radius-modal) * 0.33);
+    --w3m-radius-tag: 6px;
+    --w3m-radius-qr: calc(var(--w3m-radius-modal) * 0.55);
+}
+
+[data-theme="dark"] {
+    /* Dark theme variables */
+    --w3m-bg-overlay: rgba(0, 0, 0, 0.4);
+    --w3m-bg-primary: #1a1a1a;
+    --w3m-bg-secondary: rgba(255, 255, 255, 0.05);
+    --w3m-bg-hover: rgba(255, 255, 255, 0.08);
+    --w3m-bg-active: rgba(255, 255, 255, 0.12);
+    --w3m-bg-button: color(srgb 0.4 0.49 1);
+    --w3m-bg-button-hover: color(srgb 0.4 0.49 1 / 0.9);
+    --w3m-bg-button-active: color(srgb 0.4 0.49 1 / 0.8);
+    --w3m-text-primary: #ffffff;
+    --w3m-text-secondary: #a0a0a0;
+    --w3m-text-button: #ffffff;
+    --w3m-border-primary: rgba(255, 255, 255, 0.1);
+    --w3m-shadow-primary: rgba(0, 0, 0, 0.3) 0px 0px 0px 1px, rgba(0, 0, 0, 0.5) 0px 8px 32px 8px;
+    --w3m-tag-success-bg: rgba(38, 181, 98, 0.2);
+    --w3m-tag-success-text: #4ade80;
+}
+
+/* Radius modifier classes */
+[data-radius="xs"] {
+    --w3m-radius-modal: var(--w3m-radius-xs);
+    --w3m-radius-card: 4px;
+    --w3m-radius-button: 4px;
+    --w3m-radius-wallet: 6px;
+    --w3m-radius-icon: 4px;
+    --w3m-radius-tag: 3px;
+    --w3m-radius-qr: 6px;
+}
+
+[data-radius="s"] {
+    --w3m-radius-modal: var(--w3m-radius-s);
+    --w3m-radius-card: 8px;
+    --w3m-radius-button: 6px;
+    --w3m-radius-wallet: 10px;
+    --w3m-radius-icon: 6px;
+    --w3m-radius-tag: 4px;
+    --w3m-radius-qr: 10px;
+}
+
+[data-radius="m"] {
+    --w3m-radius-modal: var(--w3m-radius-m);
+    --w3m-radius-card: 12px;
+    --w3m-radius-button: 8px;
+    --w3m-radius-wallet: 14px;
+    --w3m-radius-icon: 8px;
+    --w3m-radius-tag: 5px;
+    --w3m-radius-qr: 14px;
+}
+
+[data-radius="l"] {
+    --w3m-radius-modal: var(--w3m-radius-l);
+    --w3m-radius-card: 16px;
+    --w3m-radius-button: 12px;
+    --w3m-radius-wallet: 16px;
+    --w3m-radius-icon: 12px;
+    --w3m-radius-tag: 6px;
+    --w3m-radius-qr: 20px;
+}
+
+[data-radius="xl"] {
+    --w3m-radius-modal: var(--w3m-radius-xl);
+    --w3m-radius-card: 24px;
+    --w3m-radius-button: 16px;
+    --w3m-radius-wallet: 20px;
+    --w3m-radius-icon: 14px;
+    --w3m-radius-tag: 8px;
+    --w3m-radius-qr: 28px;
+}
+
+.appkit-modal, .wui-card {
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.w3m-root, .wui-card, .wui-text-700 {
+    font-family: Inter, sans-serif;
+}
+
+.appkit-modal, .w3m-root, .wui-all-container, .wui-card, .wui-icon-button, .wui-wallet-box, .wui-qr-container {
+    box-sizing: border-box;
+}
+
+.wui-icon-button, .wui-wallet, .wui-wallet-box {
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: pointer;
+}
+
+.wui-help-second, .wui-wallet p, .wui-wallet-box p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.w3m-root {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    min-height: 100%;
+    height: 100%;
+    background-color: var(--w3m-bg-overlay);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    animation: modalFadeIn 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        backdrop-filter: blur(0px);
+        -webkit-backdrop-filter: blur(0px);
+    }
+    to {
+        opacity: 1;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+}
+
+.appkit-modal {
+    position: relative;
+    z-index: 999;
+    animation: modalSlideIn 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transform: translateY(0);
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.wui-card {
+    overflow: hidden;
+    line-height: 24px;
+    border-radius: var(--w3m-radius-modal);
+    background-color: var(--w3m-bg-primary);
+    box-shadow: var(--w3m-shadow-primary);
+    color: var(--w3m-text-primary);
+    border: 1px solid var(--w3m-border-primary);
+}
+
+.wui-all-wallets, .wui-connects-methods {
+    max-height: 400px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.wui-all-wallets::-webkit-scrollbar,
+.wui-connects-methods::-webkit-scrollbar {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .w3m-root {
+        justify-content: flex-end;
+        align-items: flex-end;
+        max-width: 100vw;
+    }
+    
+    .appkit-modal, .wui-card {
+        width: 100%;
+        max-width: 100vw;
+    }
+    
+    .wui-card {
+        border-radius: var(--w3m-radius-modal) var(--w3m-radius-modal) 0 0;
+    }
+    
+    @keyframes modalSlideIn {
+        from {
+            opacity: 0;
+            transform: translateY(100%);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+.wui-flex {
+    display: flex;
+    align-items: center;
+}
+
+.wui-flex-col {
+    flex-direction: column;
+}
+
+.wui-between {
+    justify-content: space-between;
+    padding: 16px 18px;
+}
+
+.wui-icon-button {
+    display: flex;
+    padding: 12px;
+    background-color: transparent;
+    text-decoration-color: var(--w3m-text-primary);
+    color: var(--w3m-text-primary);
+    border-radius: var(--w3m-radius-icon);
+    font-weight: 400;
+    text-align: center;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.wui-icon-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: currentColor;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    border-radius: inherit;
+}
+
+.wui-icon-button:hover::before {
+    opacity: 0.05;
+}
+
+.wui-icon-button:active::before {
+    opacity: 0.1;
+}
+
+.wui-icon-button:hover, .wui-wallet-box:hover, .wui-wallet:hover {
+    background-color: var(--w3m-bg-hover);
+    transform: translateY(-1px);
+}
+
+.wui-icon-button:active, .wui-wallet-box:active, .wui-wallet:active {
+    background-color: var(--w3m-bg-active);
+    transform: translateY(0);
+}
+
+.wui-text-700 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: -0.64px;
+    text-transform: capitalize;
+    tab-size: 4;
+    color: var(--w3m-text-primary);
+    text-align: left;
+}
+
+.wui-help-container {
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 24px;
+}
+
+.wui-help-icons-container {
+    gap: 20px;
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+}
+
+.wui-help-text-container {
+    gap: 6px;
+    padding: 0 24px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.wui-help-header {
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0;
+    color: var(--w3m-text-primary);
+    text-align: center;
+}
+
+.wui-help-second {
+    font-size: 14px;
+    color: var(--w3m-text-secondary);
+    text-align: center;
+}
+
+.wui-get-wallet-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 400;
+    text-align: center;
+    gap: 4px;
+    cursor: pointer;
+    border-radius: var(--w3m-radius-button);
+    padding: 8px 16px 9px 12px;
+    background-color: var(--w3m-bg-button);
+    color: var(--w3m-text-button);
+    margin-bottom: 30px;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.wui-get-wallet-button:hover {
+    background-color: var(--w3m-bg-button-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.wui-get-wallet-button:active {
+    background-color: var(--w3m-bg-button-active);
+    transform: translateY(0);
+}
+
+.wui-all-container {
+    gap: 16px;
+    padding: 0 20px;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 100%;
+}
+
+.wui-all-wallets {
+    width: 100%;
+}
+
+.wui-all-wallets-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    width: 100%;
+    padding: 8px 0;
+}
+
+.wui-wallet-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--w3m-bg-secondary);
+    padding: 12px 8px;
+    width: 104px;
+    gap: 4px;
+    border-radius: var(--w3m-radius-wallet);
+    position: relative;
+    overflow: hidden;
+}
+
+.wui-wallet-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+}
+
+.wui-wallet-box:hover::before {
+    transform: translateX(100%);
+}
+
+.wui-walletIcon, .wui-walletIcon-scaled, .wui-walletIcon-large {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--w3m-radius-icon);
+    box-sizing: border-box;
+    background-color: #e8f1fa;
+    overflow: hidden;
+}
+
+.wui-walletIcon {
+    width: 40px;
+    height: 40px;
+}
+
+.wui-walletIcon-scaled {
+    width: 56px;
+    height: 56px;
+}
+
+.wui-walletIcon-large {
+    width: 80px;
+    height: 80px;
+}
+
+.wui-walletIcon img,
+.wui-walletIcon-scaled img,
+.wui-walletIcon-large img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.wui-connects-methods, .wui-wallet {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.wui-wallet-box p {
+    font-size: 13px;
+    text-align: center;
+    color: var(--w3m-text-primary);
+    flex: 1;
+}
+
+.wui-connects-methods {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0px, black 20px, black calc(100% - 20px), transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0px, black 20px, black calc(100% - 20px), transparent 100%);
+    -webkit-mask-composite: destination-in;
+    mask-composite: intersect;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 24px 8px;
+    overflow-x: hidden;
+}
+
+.wui-wallet {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 16px 7px 8px;
+    background-color: var(--w3m-bg-secondary);
+    border-radius: var(--w3m-radius-wallet);
+    position: relative;
+}
+
+.wui-wallet::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.8s ease;
+}
+
+.wui-wallet:hover::before {
+    transform: translateX(100%);
+}
+
+.wui-wallet p {
+    flex: 1;
+    font-size: 16px;
+    color: var(--w3m-text-primary);
+}
+
+.wui-tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 5px;
+    border-radius: var(--w3m-radius-tag);
+    background-color: rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    animation: tagPulse 2s ease-in-out infinite;
+}
+
+@keyframes tagPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.wui-tag-green {
+    color: var(--w3m-tag-success-text);
+    background-color: var(--w3m-tag-success-bg);
+}
+
+.wui-tag-accent {
+    color: rgba(87, 115, 255, 1);
+    background-color: rgba(87, 115, 255, 0.15);
+}
+
+.wui-tag-accent p {
+    color: rgba(87, 115, 255, 1);
+}
+
+.wui-tag p {
+    font-weight: 500;
+    font-size: 10px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+[data-theme="dark"] .wui-tag p {
+    color: var(--w3m-text-secondary);
+}
+
+[data-theme="dark"] .wui-tag-accent p {
+    color: rgba(87, 115, 255, 1);
+}
+
+[data-theme="dark"] .wui-tag-green p {
+    color: var(--w3m-tag-success-text);
+}
+
+.wui-footer {
+    display: flex;
+    padding: 12px 0;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.wui-footer a, .wui-footer p {
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: -0.56px;
+    line-height: 18.2px;
+    transition: color 0.2s ease;
+}
+
+.wui-footer p {
+    color: var(--w3m-text-secondary);
+}
+
+.wui-footer a {
+    color: var(--w3m-bg-button);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.wui-footer a:hover {
+    color: var(--w3m-bg-button-hover);
+    text-decoration: underline;
+}
+
+/* QR Code Styles */
+.wui-qr-container {
+    padding: 20px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.wui-qr-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.wui-wallet-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.wui-wallet-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--w3m-text-primary);
+    margin: 0;
+}
+
+.wui-qr-code {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: var(--w3m-bg-primary);
+    border-radius: var(--w3m-radius-qr);
+    border: 1px solid var(--w3m-border-primary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: qrCodeGlow 3s ease-in-out infinite;
+}
+
+@keyframes qrCodeGlow {
+    0%, 100% { 
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    }
+    50% { 
+        box-shadow: 0 4px 20px rgba(64, 73, 255, 0.2); 
+    }
+}
+
+[data-theme="dark"] .wui-qr-code {
+    background: #2a2a2a;
+}
+
+.wui-qr-image {
+    width: 280px;
+    height: 280px;
+    border-radius: var(--w3m-radius-icon);
+}
+
+.wui-qr-instructions {
+    text-align: center;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.wui-instruction-header {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--w3m-text-primary);
+    margin: 0;
+}
+
+.wui-instruction-text {
+    font-size: 14px;
+    color: var(--w3m-text-secondary);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.wui-qr-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Help scroll container */
+.wui-help-scroll-container {
+    max-height: 400px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.wui-help-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Loading animations */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.wui-loading {
+    animation: spin 1s linear infinite;
+}
+
+/* Smooth transitions for theme switching */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus styles for accessibility */
+.wui-icon-button:focus-visible,
+.wui-wallet:focus-visible,
+.wui-wallet-box:focus-visible,
+.wui-get-wallet-button:focus-visible {
+    outline: 2px solid var(--w3m-bg-button);
+    outline-offset: 2px;
+}</style><script data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement {}); } })(["next-route-announcer"])</script></head>
+   <body style="overflow: auto;">
+      <div id="__next">
+         <main class="jsx-3374763626 __variable_3a0388 __variable_384f21 font-sans">
+            <nav class="sticky lg:-top-4 lg:pt-8 pt-4 top-0 pb-4 px-5 z-50 lg:h-[84px] h-[64px]">
+               <div class="flex justify-between items-center p-0 w-full mx-auto max-w-[1216px]">
+                  <div class="flex lg:gap-6 gap-3">
+                     <div class="lg:hidden flex">
+                        <button class="inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 text-white rounded-md h-8 w-8 -ml-2 -mr-1 outline-none hover:backdrop-brightness-100 focus-visible:backdrop-brightness-100">
+                        </button><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-:rc:" data-state="closed" class="outline-none">
+                           <svg viewBox="0 0 4.7407407407407405 4" overflow="visible" preserveAspectRatio="none" width="16" height="13.5" class="outline-none">
+                              <line x1="0" x2="4.7407407407407405" y1="0" y2="0" stroke="#9D9FA1" stroke-width="2" vector-effect="non-scaling-stroke" class="outline-none" style="transform: none; transform-origin: 0px 0px 0px;" transform-origin="0px 0px"></line>
+                              <line x1="0" x2="4.7407407407407405" y1="2" y2="2" stroke="#9D9FA1" stroke-width="2" vector-effect="non-scaling-stroke" class="outline-none" opacity="1"></line>
+                              <line x1="0" x2="4.7407407407407405" y1="4" y2="4" stroke="#9D9FA1" stroke-width="2" vector-effect="non-scaling-stroke" class="outline-none" style="transform: none; transform-origin: 0px 0px 0px;" transform-origin="0px 0px"></line>
+                           </svg>
+                        </button>
+                        
+                     </div>
+                     <a href=""><img alt="Trojan" loading="lazy" width="106" height="32" decoding="async" data-nimg="1" style="color: transparent;" src="logo-with-text.svg"></a>
+                     <ul class="items-center gap-6 lg:flex hidden">
+                        <li><a href="https://t.me/trojanbot_official_bot?start=r-pages" class="text-sm font-medium leading-5" target="_blank">Telegram Bot</a></li>
+                        <li><a href="https://docs.trojanonsolana.com/" class="text-sm font-medium leading-5" target="_blank">Learn</a></li>
+                     </ul>
+                  </div>
+                  
+               </div>
+            </nav>
+            <div class="flex flex-col">
+               <section class="w-full max-w-[936px] mx-auto mt-[64px] pb-10 px-5 pt-[180px] horse-bg relative">
+                  <p class="uppercase text-xs tracking-[5px] text-white/50 text-center">Fund Your Wallet</p>
+                  <h2 class="mt-3 font-medium text-3xl md:text-5xl max-w-[500px] mx-auto w-full text-center">Start Trading with Trojan on Solana</h2>
+                  <p class="mt-6 text-white/70 text-center max-w-[600px] mx-auto">Connect your wallet and deposit SOL to activate your Trojan trading bot. Minimum 2 SOL required to start trading.</p>
+                  
+                  <!-- Wallet Connection Section -->
+                  <div class="mt-12 max-w-[500px] mx-auto" style="margin-top:20px">
+                     <div class="rounded-[16px] border border-[#272A2F] bg-[#1F2127] p-6 mb-6">
+                        <div class="text-center mb-6">
+                           <h3 class="text-lg font-medium text-white mb-2">Wallet Connection</h3>
+                           <p class="text-sm text-white/60">Connect your Solana wallet to get started</p>
+                        </div>
+                        
+                        <div id="wallet-status" class="mb-6">
+                           <div class="rounded-[12px] bg-[#101319] p-4 text-center">
+                              <p class="text-sm text-white/60 mb-2">Current Balance</p>
+                              <p class="font-mono text-2xl text-white" id="balance-display">0.0000 SOL</p>
+                              <p class="text-xs text-white/40 mt-2" id="wallet-address">No wallet connected</p>
+                           </div>
+                        </div>
+                        
+                        <button id="connect-wallet-btn" class="goAuth w-full inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 bg-white text-[#010409] hover:opacity-90 focus-visible:opacity-90 px-6 py-3 text-base leading-6 rounded-lg h-12 mb-4">
+                           <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2H4zm2 6a2 2 0 114 0 2 2 0 01-4 0zm6 0a2 2 0 114 0 2 2 0 01-4 0z" clip-rule="evenodd"></path>
+                           </svg>
+                           Connect Wallet
+                        </button>
+                        
+                        <button id="refresh-balance-btn" class="w-full inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 text-white grey-button-bg border border-white/10 hover:backdrop-brightness-150 focus-visible:backdrop-brightness-150 px-6 py-2 text-sm leading-5 rounded-lg h-10" disabled="">
+                           <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                           </svg>
+                           Refresh Balance
+                        </button>
+                     </div>
+                  </div>
+
+                  <!-- Deposit Information Cards -->
+                  <div class="pt-8 flex flex-wrap gap-4 justify-center md:flex-row flex-col items-center">
+                     <div class="py-2 px-6 rounded-full border border-[#26292E] text-white text-center w-auto" style="background: linear-gradient(rgb(12, 15, 21) 0%, rgb(29, 31, 37) 100%);">Minimum 2 SOL Required</div>
+                     <div class="py-2 px-6 rounded-full border border-[#0D2D26] text-[#14F195] text-center w-auto" style="background: linear-gradient(rgb(11, 16, 21) 0%, rgb(12, 28, 28) 100%);"><span class="hidden md:inline">🎉 40% Bonus on 10+ SOL deposits (New members only)</span><span class="md:hidden">🎉 40% Bonus on 10+ SOL</span></div>
+                     <div class="py-2 px-6 rounded-full border border-[#26292E] text-white text-center w-auto" style="background: linear-gradient(rgb(12, 15, 21) 0%, rgb(29, 31, 37) 100%);">Instant Activation</div>
+                  </div>
+
+                  <!-- Deposit Amount Section -->
+                  <div class="hidden md:flex md:gap-6 md:mt-[56px] mt-8 flex-col md:flex-row gap-4 max-w-[678px] mx-auto w-full relative" id="deposit-section" style="display: none;">
+                     <div class="absolute -top-[200px] -right-[200px] h-[500px] w-[500px] rounded-full lg:block hidden -z-10 bg-glow"></div>
+                     <div class="absolute -bottom-[180px] -left-[170px] h-[450px] w-[450px] rounded-full lg:block hidden -z-10 bg-glow-1 blur-sm"></div>
+                     <div class="rounded-t-[10px] rounded-b-[12px] border border-[#272A2F] flex-1 bg-[#1F2127] p-4 z-10">
+                        <div class="pt-2 pb-[10px] text-center">
+                           <p class="text-sm text-white/80 font-medium text-center">Deposit Amount</p>
+                        </div>
+                        <div class="pt-4 pb-4 rounded-[10px] bg-[#101319]">
+                           <input type="number" id="deposit-amount" placeholder="Enter SOL amount" min="2" step="0.1" class="w-full bg-transparent text-center text-xl font-mono text-white border-none outline-none placeholder-white/40" value="">
+                        </div>
+                     </div>
+                     <div class="rounded-t-[10px] rounded-b-[12px] border border-[#272A2F] flex-1 bg-[#1F2127] p-4 z-10">
+                        <div class="pt-2 pb-[10px] text-center">
+                           <p class="text-sm text-white/80 font-medium text-center">You'll Receive</p>
+                        </div>
+                        <div class="pt-4 pb-4 rounded-[10px] bg-[#101319]">
+                           <p class="font-mono text-center text-xl text-[#14F195]" id="receive-amount">0.0000 SOL</p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <!-- Mobile Deposit Section -->
+                  <div class="md:hidden flex pt-[28px] border-t border-white/5 mt-10 overflow-hidden relative pb-[28px]" id="mobile-deposit-section" style="display: none;">
+                     <div class="absolute w-[80%] h-[90px] -top-[45px] left-1/2 -translate-x-1/2 rounded-full blur-xl bg-white bg-opacity-[0.08]"></div>
+                     <div class="w-full z-10">
+                        <div class="mb-4">
+                           <p class="text-sm text-white text-center mb-2">Deposit Amount</p>
+                           <input type="number" id="mobile-deposit-amount" placeholder="Enter SOL amount" min="2" step="0.1" class="w-full bg-[#101319] text-center text-lg font-mono text-white border border-white/10 rounded-lg p-3 outline-none placeholder-white/40" value="">
+                        </div>
+                        <div class="text-center">
+                           <p class="text-sm text-white mb-1">You'll Receive</p>
+                           <p class="text-lg text-[#14F195] font-mono" id="mobile-receive-amount">0.0000 SOL</p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <!-- Action Buttons -->
+                  <div class="md:mt-[56px] mt-8 flex gap-4 items-center justify-center md:flex-row flex-col">
+                     <button id="deposit-btn" class="inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 bg-white text-[#010409] hover:opacity-90 focus-visible:opacity-90 px-6 py-3 text-base leading-6 rounded-lg h-12 w-full sm:w-auto" disabled="">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                        Deposit SOL
+                     </button>
+                     <a target="_blank" href="https://t.me/trojanbot_official_bot?start=r-pages" class="inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 text-white grey-button-bg border border-white/10 hover:backdrop-brightness-150 focus-visible:backdrop-brightness-150 px-4 py-2 text-sm leading-5 rounded-lg h-9 w-full sm:w-auto">
+                        Back to Bot
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="w-4 h-4 ml-2 text-white/60">
+                           <path fill="currentColor" fill-rule="evenodd" d="M6.667 4.273 10.394 8l-3.727 3.727-1.061-1.06L8.273 8 5.606 5.333z" clip-rule="evenodd"></path>
+                        </svg>
+                     </a>
+                  </div>
+               </section>
+               
+              
+            </div>
+            <footer>
+               <div class="max-w-[1256px] w-full mx-auto px-5 lg:py-[80px] py-8 flex gap-6 lg:justify-between lg:flex-row flex-col-reverse">
+                  <div class="flex flex-col justify-between gap-6 ">
+                     <div class="lg:flex hidden flex-col gap-6">
+                        <a href=""><img alt="Trojan" loading="lazy" width="106" height="32" decoding="async" data-nimg="1" style="color: transparent;" src="logo-with-text.svg"></a>
+                        <div class="flex flex-col">
+                           <p class="text-white/60 text-sm">Audits</p>
+                           <div class="h-[1px] w-full mt-4 mb-4" style="background: linear-gradient(90deg, rgb(45, 47, 52) 0%, rgb(10, 13, 19) 100%);"></div>
+                           <div class="flex gap-[40px] items-center self-start">
+                              <div class="flex flex-col gap-1">
+                                 <a href="https://www.trailofbits.com/" target="_blank" class="text-sm text-white hover:underline">Trail of Bits</a>
+                                 <p class="text-white/60 text-sm">2024</p>
+                              </div>
+                              <div class="flex rounded-full border-[#2A2C32] border px-[14px] h-[32px] justify-center gap-2 items-center" style="background: linear-gradient(rgb(11, 14, 19) 0%, rgb(20, 20, 26) 100%);">
+                                 <p class="text-white/80 text-sm">Completed</p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <p class="text-white/60 text-sm">© 2025 <a href="" target="_blank" class="hover:underline">Trojan Trading</a>. All rights reserved.</p>
+                  </div>
+                  <div class="flex gap-6 lg:max-w-[500px] lg:flex-1 lg:justify-between lg:flex-row flex-col items-start">
+                     
+                     <div class="flex flex-col gap-4">
+                        <p class="lg:text-sm">Telegram</p>
+                        <a class="text-white/60 lg:text-sm hover:underline lg:ml-0 ml-4" href="https://trojan.com/privacy/tg">Privacy Policy</a><a class="text-white/60 lg:text-sm hover:underline lg:ml-0 ml-4" href="https://trojan.com/tos/tg">Terms of Use</a>
+                     </div>
+                     <div class="flex flex-col gap-4">
+                        <p class="lg:text-sm">Our Socials</p>
+                        <a href="https://x.com/TrojanTrading" target="_blank" class="text-white/60 lg:text-sm hover:underline flex items-center gap-3  lg:ml-0 ml-4"><img alt="@TrojanTrading" loading="lazy" width="28" height="28" decoding="async" data-nimg="1" style="color: transparent;" src="f-x.webp">@TrojanTrading</a><a href="https://x.com/TrojanOnSolana" target="_blank" class="text-white/60 lg:text-sm hover:underline flex items-center gap-3  lg:ml-0 ml-4"><img alt="@TrojanOnSolana" loading="lazy" width="28" height="28" decoding="async" data-nimg="1" style="color: transparent;" src="f-x.webp">@TrojanOnSolana</a><a href="https://www.youtube.com/@TrojanOnSolana" target="_blank" class="text-white/60 lg:text-sm hover:underline flex items-center gap-3  lg:ml-0 ml-4"><img alt="YouTube" loading="lazy" width="28" height="28" decoding="async" data-nimg="1" style="color: transparent;" src="f-youtube.webp">YouTube</a><a href="https://tiktok.com/@trojan" target="_blank" class="text-white/60 lg:text-sm hover:underline flex items-center gap-3  lg:ml-0 ml-4"><img alt="TikTok" loading="lazy" width="28" height="28" decoding="async" data-nimg="1" style="color: transparent;" src="f-tiktok.webp">TikTok</a><a href="https://t.me/trojan" target="_blank" class="text-white/60 lg:text-sm hover:underline flex items-center gap-3  lg:ml-0 ml-4"><img alt="Telegram" loading="lazy" width="28" height="28" decoding="async" data-nimg="1" style="color: transparent;" src="f-telegram.webp">Telegram</a>
+                     </div>
+                  </div>
+                  <div class="lg:hidden flex flex-col">
+                     <p class="text-white/60 text-sm">Audits</p>
+                     <div class="h-[1px] w-full mt-4 mb-4" style="background: linear-gradient(90deg, rgb(45, 47, 52) 0%, rgb(10, 13, 19) 100%);"></div>
+                     <div class="flex gap-[40px] items-center">
+                        <div class="flex flex-col gap-1">
+                           <a href="https://www.trailofbits.com/" target="_blank" class="text-sm text-white hover:underline">Trail of Bits</a>
+                           <p class="text-white/60 text-sm">сентябрь</p>
+                        </div>
+                        <div class="flex rounded-full border-[#2A2C32] border px-3 py-2 gap-2 items-center" style="background: linear-gradient(rgb(11, 14, 19) 0%, rgb(20, 20, 26) 100%);">
+                           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g opacity="0.4">
+                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M7.00019 1.1665C7.24181 1.16653 7.43763 1.36242 7.43763 1.60404L7.43746 3.64571C7.43746 3.88733 7.24152 4.08319 6.9999 4.08317C6.75828 4.08315 6.56246 3.88726 6.56246 3.64563L6.56263 1.60396C6.56263 1.36234 6.75858 1.16648 7.00019 1.1665ZM2.87532 2.87489C3.04619 2.70405 3.3232 2.70408 3.49404 2.87495L4.93759 4.31875C5.10843 4.48962 5.10841 4.76663 4.93754 4.93747C4.76667 5.10831 4.48966 5.10829 4.31882 4.93742L2.87527 3.49361C2.70443 3.32274 2.70446 3.04574 2.87532 2.87489ZM11.1251 2.87534C11.2959 3.04619 11.2959 3.3232 11.1251 3.49406L9.68137 4.93773C9.51051 5.10858 9.23349 5.10858 9.06263 4.93773C8.89177 4.76688 8.89177 4.48987 9.06263 4.31901L10.5063 2.87534C10.6772 2.70448 10.9542 2.70448 11.1251 2.87534ZM1.16663 7.00025C1.16663 6.75863 1.3625 6.56275 1.60413 6.56275H3.64579C3.88742 6.56275 4.08329 6.75863 4.08329 7.00025C4.08329 7.24186 3.88742 7.43775 3.64579 7.43775H1.60413C1.3625 7.43775 1.16663 7.24186 1.16663 7.00025ZM9.91663 7.00025C9.91663 6.75863 10.1125 6.56275 10.3541 6.56275H12.3958C12.6374 6.56275 12.8333 6.75863 12.8333 7.00025C12.8333 7.24186 12.6374 7.43775 12.3958 7.43775H10.3541C10.1125 7.43775 9.91663 7.24186 9.91663 7.00025ZM9.06245 9.0621C9.23331 8.89124 9.51033 8.89124 9.68119 9.0621L11.1249 10.5058C11.2957 10.6766 11.2957 10.9537 11.1249 11.1245C10.954 11.2953 10.677 11.2953 10.5061 11.1245L9.06245 9.68084C8.89165 9.50998 8.89165 9.23295 9.06245 9.0621ZM4.93785 9.0625C5.10871 9.23336 5.10871 9.51039 4.93785 9.68125L3.49418 11.1249C3.32332 11.2958 3.04631 11.2958 2.87546 11.1249C2.7046 10.9541 2.7046 10.6771 2.87546 10.5062L4.31913 9.0625C4.48999 8.89165 4.767 8.89165 4.93785 9.0625ZM7.00013 9.9165C7.24175 9.9165 7.43763 10.1124 7.43763 10.354V12.3957C7.43763 12.6373 7.24175 12.8332 7.00013 12.8332C6.75852 12.8332 6.56263 12.6373 6.56263 12.3957V10.354C6.56263 10.1124 6.75852 9.9165 7.00013 9.9165Z" fill="white"></path>
+                              </g>
+                           </svg>
+                           <p class="text-white/80 text-sm">In Progress</p>
+                        </div>
+                     </div>
+                  </div>
+                  <a href="#" id="trade-wallet-btn" class="inline-flex items-center justify-center whitespace-nowrap label-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0 ring-faded-100 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 bg-white text-[#010409] hover:opacity-90 focus-visible:opacity-90 h-8 rounded-md px-3 text-sm leading-5 lg:hidden">
+                     Trade Now
+                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="w-4 h-4 ml-2">
+                        <path fill="currentColor" fill-rule="evenodd" d="M6.667 4.273 10.394 8l-3.727 3.727-1.061-1.06L8.273 8 5.606 5.333z" clip-rule="evenodd"></path>
+                     </svg>
+                  </a>
+               </div>
+            </footer>
+         </main>
+      </div>
+      <next-route-announcer>
+         <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p>
+      </next-route-announcer>
+      <iframe id="intercom-frame" style="position: absolute !important; opacity: 0 !important; width: 1px !important; height: 1px !important; top: 0 !important; left: 0 !important; border: none !important; display: block !important; z-index: -1 !important; pointer-events: none;" aria-hidden="true" tabindex="-1" title="Intercom" src="index_1.html"></iframe>
+      <div class="intercom-lightweight-app">
+         <style id="intercom-lightweight-app-style" type="text/css">
+            @keyframes intercom-lightweight-app-launcher {
+            from {
+            opacity: 0;
+            transform: scale(0.5);
+            }
+            to {
+            opacity: 1;
+            transform: scale(1);
+            }
+            }
+            @keyframes intercom-lightweight-app-gradient {
+            from {
+            opacity: 0;
+            }
+            to {
+            opacity: 1;
+            }
+            }
+            @keyframes intercom-lightweight-app-messenger {
+            0% {
+            opacity: 0;
+            transform: scale(0);
+            }
+            40% {
+            opacity: 1;
+            }
+            100% {
+            transform: scale(1);
+            }
+            }
+            .intercom-lightweight-app {
+            position: fixed;
+            z-index: 2147483001;
+            width: 0;
+            height: 0;
+            font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            }
+            .intercom-lightweight-app-gradient {
+            position: fixed;
+            z-index: 2147483002;
+            width: 500px;
+            height: 500px;
+            bottom: 0;
+            right: 0;
+            pointer-events: none;
+            background: radial-gradient(
+            ellipse at bottom right,
+            rgba(29, 39, 54, 0.16) 0%,
+            rgba(29, 39, 54, 0) 72%);
+            animation: intercom-lightweight-app-gradient 200ms ease-out;
+            }
+            .intercom-lightweight-app-launcher {
+            position: fixed;
+            z-index: 2147483003;
+            padding: 0 !important;
+            margin: 0 !important;
+            border: none;
+            bottom: 20px;
+            right: 20px;
+            max-width: 48px;
+            width: 48px;
+            max-height: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #feffff;
+            cursor: pointer;
+            box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.06), 0 2px 32px 0 rgba(0, 0, 0, 0.16);
+            transition: transform 167ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+            box-sizing: content-box;
+            }
+            .intercom-lightweight-app-launcher:hover {
+            transition: transform 250ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+            transform: scale(1.1)
+            }
+            .intercom-lightweight-app-launcher:active {
+            transform: scale(0.85);
+            transition: transform 134ms cubic-bezier(0.45, 0, 0.2, 1);
+            }
+            .intercom-lightweight-app-launcher:focus {
+            outline: none;
+            }
+            .intercom-lightweight-app-launcher-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 48px;
+            height: 48px;
+            transition: transform 100ms linear, opacity 80ms linear;
+            }
+            .intercom-lightweight-app-launcher-icon-open {
+            opacity: 1;
+            transform: rotate(0deg) scale(1);
+            }
+            .intercom-lightweight-app-launcher-icon-open svg {
+            width: 24px;
+            height: 24px;
+            }
+            .intercom-lightweight-app-launcher-icon-open svg path {
+            fill: rgb(20, 22, 26);
+            }
+            .intercom-lightweight-app-launcher-icon-self-serve {
+            opacity: 1;
+            transform: rotate(0deg) scale(1);
+            }
+            .intercom-lightweight-app-launcher-icon-self-serve svg {
+            height: 44px;
+            }
+            .intercom-lightweight-app-launcher-icon-self-serve svg path {
+            fill: rgb(20, 22, 26);
+            }
+            .intercom-lightweight-app-launcher-custom-icon-open {
+            max-height: 24px;
+            max-width: 24px;
+            opacity: 1;
+            transform: rotate(0deg) scale(1);
+            }
+            .intercom-lightweight-app-launcher-icon-minimize {
+            opacity: 0;
+            transform: rotate(-60deg) scale(0);
+            }
+            .intercom-lightweight-app-launcher-icon-minimize svg path {
+            fill: rgb(20, 22, 26);
+            }
+            /* Extended launcher styles */
+            .intercom-lightweight-app-launcher.intercom-launcher-extended {
+            width: calc(180px - 30px);
+            max-width: calc(180px - 30px);
+            height: calc(45px - 26px);
+            max-height: calc(45px - 26px);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 12px 16px 12px 12px !important;
+            gap: 6px;
+            /* Use theme background instead of hardcoded gradient */
+            background: #feffff;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0px -2px 50px rgba(0, 0, 0, 0.1);
+            }
+            .intercom-lightweight-app-launcher.intercom-launcher-extended .intercom-lightweight-app-launcher-icon {
+            position: relative;
+            width: 24px;
+            height: 24px;
+            }
+            .intercom-lightweight-app-launcher-text {
+            /* Match text color with launcher icon */
+            color: rgb(20, 22, 26);
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.5;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 140px;
+            opacity: 1;
+            transition: opacity 80ms linear;
+            }
+            .intercom-lightweight-app-messenger {
+            position: fixed;
+            z-index: 2147483003;
+            overflow: hidden;
+            background-color: #ffffff;
+            animation: intercom-lightweight-app-messenger 250ms cubic-bezier(0, 1, 1, 1);
+            transform-origin: bottom right;
+            width: 400px;
+            height: calc(100% - 104px);
+            max-height: 704px;
+            min-height: 250px;
+            right: 20px;
+            bottom: 84px;
+            box-shadow: 0 5px 40px rgba(0,0,0,0.16);
+            border-radius: 16px;
+            }
+            .intercom-lightweight-app-messenger-header {
+            height: 64px;
+            border-bottom: none;
+            background: #ffffff;
+            }
+            .intercom-lightweight-app-messenger-footer{
+            position:absolute;
+            bottom:0;
+            width: 100%;
+            height: 80px;
+            background: #ffffff;
+            font-size: 14px;
+            line-height: 21px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+            }
+            @media print {
+            .intercom-lightweight-app {
+            display: none;
+            }
+            }
+         </style>
+         <div class="intercom-lightweight-app-launcher intercom-launcher" role="button" tabindex="0" aria-label="Open Intercom Messenger" aria-live="polite">
+            <div class="intercom-lightweight-app-launcher-icon intercom-lightweight-app-launcher-icon-open">
+               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 32">
+                  <path d="M28 32s-4.714-1.855-8.527-3.34H3.437C1.54 28.66 0 27.026 0 25.013V3.644C0 1.633 1.54 0 3.437 0h21.125c1.898 0 3.437 1.632 3.437 3.645v18.404H28V32zm-4.139-11.982a.88.88 0 00-1.292-.105c-.03.026-3.015 2.681-8.57 2.681-5.486 0-8.517-2.636-8.571-2.684a.88.88 0 00-1.29.107 1.01 1.01 0 00-.219.708.992.992 0 00.318.664c.142.128 3.537 3.15 9.762 3.15 6.226 0 9.621-3.022 9.763-3.15a.992.992 0 00.317-.664 1.01 1.01 0 00-.218-.707z"></path>
+               </svg>
+            </div>
+            <div class="intercom-lightweight-app-launcher-icon intercom-lightweight-app-launcher-icon-minimize">
+               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M18.601 8.39897C18.269 8.06702 17.7309 8.06702 17.3989 8.39897L12 13.7979L6.60099 8.39897C6.26904 8.06702 5.73086 8.06702 5.39891 8.39897C5.06696 8.73091 5.06696 9.2691 5.39891 9.60105L11.3989 15.601C11.7309 15.933 12.269 15.933 12.601 15.601L18.601 9.60105C18.9329 9.2691 18.9329 8.73091 18.601 8.39897Z" fill="currentColor"></path>
+               </svg>
+            </div>
+         </div>
+      </div>
+
+      
+
+      
+      
+
+</body></html>
